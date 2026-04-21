@@ -1,0 +1,81 @@
+loan_id
+DATE
+CUSTOMER_AGE
+TOTAL_PAID
+TOTAL_DUE_TODAY
+BALANCE
+DAYS_PAST_DUE
+CLOSING_BALANCE
+ADVANCE
+BALANCE_DUE_TO_DATE
+ARREARS
+BALANCE_DUE_STATUS
+PAYMENT
+EXPECTED_PAYMENT
+FIRST_PAYMENT
+FIRST_EXPECTED_PAYMENT
+ACCOUNT_STATUS_L1
+ACCOUNT_STATUS_L2
+RETURN_DATE_x
+SALE_DATE_x
+CREDIT_CHECK_DONE
+PAYMENT_AMOUNT
+ADJUSTMENT_AMOUNT
+PREPAYMENT_AMOUNT
+DEPOSIT
+WEEKLY_RATE
+CREDIT_EXPIRY
+NEXT_INVOICE_DATE
+DISCOUNT
+OVERPAYMENT_AMOUNT
+MAX_PAYMENT_DATE
+INITIAL_PAY
+TOTAL_PAID_WITH_ADJUSTMENTS_15D
+date
+Unnamed: 28
+_id
+provider
+date_of_birth
+createdAt UTC
+Citizenship
+Gender
+Duration
+Received
+Persons Received From Total
+Banks Received
+Paybills Received Others
+SALE_ID
+SALE_DATE_y
+RETURNED
+RETURN_DATE_y
+SALE_TYPE
+SELLER
+SELLER_TYPE
+RETURN_POLICY_COMPLIANCE
+CASH_PRICE
+LOAN_PRICE
+CLIENT_MODEL
+BUSINESS_MODEL
+LOAN_TERM
+PRODUCT_NAME
+MODEL
+age
+age_band
+avg_monthly_income
+income_band
+Submission ID
+Respondent ID
+Submitted at
+"Using a scale from 0 (not likely) to 10 (very likely), how likely are you to recommend MoPhones to friends or family?"
+What is the main reason for your score?
+What is one thing we could do to improve your experience with us?
+Are you happy with the quality and performance of your MoPhones device?
+Are you happy with the service and support provided by MoPhones?
+Have you ever experienced a delay in your payment reflecting in your Mophones account?
+Have you ever had difficulty getting assistance from MoPhones customer support when needed?
+(If Yes) – Please describe the challenge you faced and how we can improve your experience.
+Have you experienced any battery-related issues with your MoPhones device?
+Have you used the MoPhones app (MoApp) to manage your account or make payments?
+Which communication channel do you prefer when contacting MoPhones for inquiries or support?
+Have you ever had your phone lock despite making a payment on time?
+Any other Feedback?
